@@ -19,6 +19,34 @@ I lead software projects and build client applications. Over 16 years I have wor
 
 C# · Java · JavaScript · C++ · Python · HTML · CSS · full-stack development · Android
 
+## Certifications & Training
+
+**Programming & full-stack**
+- Full Stack Development Track — Udacity (Apr 2021)
+- Data Analysis Track — Udacity (Apr 2021)
+- Python Core — Sololearn (Mar 2021)
+- C# — Sololearn (May 2021)
+- Java — Sololearn (May 2021)
+- JavaScript — Sololearn (May 2021)
+- C++ — Sololearn (Apr 2021)
+- Java Certification (Java OOPs) — Ganesh Kadam (Sep 2023)
+- Django REST API Bootcamp — Udemy (Mar 2024)
+
+**IT infrastructure & security**
+- Complete Linux Training Course — Udemy (Mar 2024)
+- Information Security Professional Certification — IMTF (Sep 2023)
+
+**AI & data**
+- AI Literacy — IBM (Dec 2026)
+- JavaScript For Beginners — Proper Dot Institute (Mar 2026)
+
+**Other**
+- Google Analytics for Beginners — Google (Sep 2023 – Nov 2026)
+- Advanced French — The Open University (Sep 2023)
+- Learn Carnatic Flute, Vol. 9 — Udemy (Oct 2021)
+
+Full list and credential IDs: [LinkedIn](https://www.linkedin.com/in/maruf-ashurov-70176a271/)
+
 ## Experience (selected)
 
 | Period | Role | Organization |
